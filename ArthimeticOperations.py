@@ -7,6 +7,4 @@ print("Division:", a / b)
 print("Modulus:", a % b)
 print("Exponentiation:", a ** b)
 print("Floor Division:", a // b)
-print("Comparison (a > b):", a > b)
-print("Comparison (a < b):", a < b)
-print("Comparison (a == b):", a == b)
+
